@@ -28,5 +28,9 @@ on my way to become pony town's chrom fire emblem awakening!!
 <img width="474" height="47" alt="Screenshot_20261130-074917" src="https://github.com/user-attachments/assets/5ef83588-7e06-427f-bee1-b985b2d77266" />
 
     @/pt-hall-of-fans!!!!
+
+<img width="396" height="76" alt="Screenshot_20261201-081534" src="https://github.com/user-attachments/assets/76f60501-f1ce-418f-b0fd-86474b6407a6" />
+
+    @piddlesjet!!!!
     
 </details>
