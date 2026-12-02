@@ -31,14 +31,14 @@ on my way to become pony town's chrom fire emblem awakening!!
 
 <img width="396" height="76" alt="Screenshot_20261201-081534" src="https://github.com/user-attachments/assets/76f60501-f1ce-418f-b0fd-86474b6407a6" />
 
-    @piddlesjet!!!!
+    @/piddlesjet!!!!
 
 <img width="476" height="71" alt="Screenshot_20261201-164817" src="https://github.com/user-attachments/assets/4030b051-01da-47e6-8f6b-4eae8e4501e8" />
 
-    @juminotown!!!
+    @/juminotown!!!
 
 <img width="489" height="44" alt="Screenshot_20261201-164643" src="https://github.com/user-attachments/assets/bf8ac8f0-2514-4fc0-8762-820583fbef13" />
 
-    @THE-TEMPTEST!!! ...emblem** /hj
+    @/THE-TEMPTEST!!! ...emblem** /hj
     
 </details>
