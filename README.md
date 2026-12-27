@@ -2,7 +2,10 @@
     <img width="300" height="300" alt="Untitled188_20261117103155" src="https://github.com/user-attachments/assets/38c0df1c-c5d6-4058-8e54-c0ffcfa57c3b" />
     
 on my way to become pony town's chrom fire emblem awakening!!
-    
+
+<img width="400" height="300" alt="chrom-chrom-fire-emblem" src="https://github.com/user-attachments/assets/ea539d3c-417b-414b-87bd-9862dce6310b" />
+
+
 </div>
 
 <div align="right">
@@ -42,3 +45,5 @@ on my way to become pony town's chrom fire emblem awakening!!
     @/THE-TEMPTEST!!! ...emblem** /hj
     
 </details>
+
+<img width="400" height="300" alt="chrom-chrom-fire-emblem" src="https://github.com/user-attachments/assets/cb49edeb-8ade-40a4-ab59-7caed3d200f8" />
