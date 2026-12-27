@@ -46,4 +46,4 @@ on my way to become pony town's chrom fire emblem awakening!!
     
 </details>
 
-<img width="400" height="300" alt="chrom-chrom-fire-emblem" src="https://github.com/user-attachments/assets/cb49edeb-8ade-40a4-ab59-7caed3d200f8" />
+<img width="498" height="228" alt="chrom-fire-emblem" src="https://github.com/user-attachments/assets/3b552fc6-2cff-4c34-b403-1fb04e13dc32" />
